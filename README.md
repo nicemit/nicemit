@@ -1,10 +1,12 @@
 # Hey, I'm Amit 👋
 
-I enjoy coding, solving interesting problems, and exploring niche software, tools, and technologies.
+I enjoy building things, exploring interesting technologies, and solving problems that make me curious.
 
-I like learning by building and sharing what I learn.
+I'm particularly interested in software architecture, AI, open-source ecosystems, developer tools, and self-hosted systems. I also enjoy stepping outside software and experimenting with hardware.
 
-🧪 **Building:** [Carbora Labs](https://carboralabs.com)
-🛠️ **Interests:** Open Source · Self-hosting · AI · Developer Tools · Hardware
+I believe the best way to learn something is to build with it, break things, and share what I discover.
 
-[🌐 Website](https://carboralabs.com) · [💼 LinkedIn](https://www.linkedin.com/in/amit-d44/)
+🛠️ **Building:** [Carbora Labs](#)  
+🔬 **Exploring:** AI · Open Source · Developer Tools · Self-hosting · Hardware
+
+🌐 [Website](#) · 💼 [LinkedIn](#)
