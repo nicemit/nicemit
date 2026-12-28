@@ -1,12 +1,15 @@
 # Hey, I'm Amit 👋
 
-I enjoy building things, exploring interesting technologies, and solving problems that make me curious.
+Software engineer building local-first tools, AI agent workflows, and developer tooling. I care a lot about clean architecture, open-source ecosystems, self-hosted systems, and the occasional hardware rabbit hole.
 
-I'm particularly interested in software architecture, AI, open-source ecosystems, developer tools, and self-hosted systems. I also enjoy stepping outside software and experimenting with hardware.
+### What I'm up to
+- **Building:** [Carbora Labs](https://carboralabs.com) and tools I want to use myself (like [gen-wal](https://github.com/nicemit/gen-wal) and [sideways](https://github.com/nicemit/sideways))
+- **Contributing:** Open-source AI, agent, and developer-tool projects
+- **Stack:** TypeScript, Python, Linux, self-hosted infrastructure
 
-I believe the best way to learn something is to build with it, break things, and share what I discover.
+### Let's collaborate
+Always happy to jam on interesting open-source projects, AI/agent tooling, dev tools, or early product ideas—whether that's co-building, shipping a tricky feature/bug fix, or trading architecture notes.
 
-🛠️ **Building:** [Carbora Labs](#)  
-🔬 **Exploring:** AI · Open Source · Developer Tools · Self-hosting · Hardware
+If you're working on something cool and want a collaborator, feel free to reach out:
 
-🌐 [Website](#) · 💼 [LinkedIn](#)
+🌐 [carboralabs.com](https://carboralabs.com) · 💼 [LinkedIn](YOUR_LINKEDIN_URL) · ✉️ [Email](mailto:YOUR_EMAIL)
