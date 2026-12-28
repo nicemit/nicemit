@@ -12,4 +12,4 @@ Always happy to jam on interesting open-source projects, AI/agent tooling, dev t
 
 If you're working on something cool and want a collaborator, feel free to reach out:
 
-🌐 [carboralabs.com](https://carboralabs.com) · 💼 [LinkedIn](YOUR_LINKEDIN_URL) · ✉️ [Email](mailto:YOUR_EMAIL)
+🌐 [carboralabs.com](https://carboralabs.com) · 💼 [LinkedIn](YOUR_LINKEDIN_URL) · ✉️ [Email](mailto:amitdawar44@gmail.com)
